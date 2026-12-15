@@ -1,0 +1,5 @@
+$ curl -fsSL https://api.github.com/repos/nyamthabadvishal/simple-Interest-Calculator | jq '{fork, parent: (.parent.full_name // null)}'
+{
+  "fork": false,
+  "parent": null
+}
